@@ -1,0 +1,392 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Natalie Nguyen — UX Design & Research</title>
+    <script>
+      if ((!location.hash || location.hash === "#home") && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
+        document.documentElement.classList.add("phin-pending");
+        setTimeout(() => document.documentElement.classList.remove("phin-pending"), 3200);
+      }
+      try {
+        if (localStorage.getItem("nat-theme") === "dark") document.documentElement.classList.add("dark");
+      } catch {}
+    </script>
+    <link rel="stylesheet" href="style.css?v=44">
+    <script defer src="stories.js?v=9"></script>
+    <script defer src="script.js?v=39"></script>
+    <link rel="stylesheet" href="icc.css?v=42">
+    <link rel="stylesheet" href="type-v17.css?v=36">
+    <link rel="stylesheet" href="phin.css?v=40">
+    <script defer src="phin.js?v=40"></script>
+  </head>
+  <body>
+    <header>
+      <a class="brand" href="#home" aria-label="Natalie Nguyen home"><svg viewBox="0 0 86 50" aria-hidden="true"><path d="M4 36Q17 5 11 35C39 -12 8 51 32 28M44 21C40 15 23 42 39 31L44 22Q36 48 60 19M53 19L78 15M68 4Q38 56 80 26"/></svg></a>
+      <nav>
+        <a href="#work">Work</a>
+        <a href="#about">About</a>
+        <button id="theme" aria-label="Dark mode" aria-pressed="false"><svg viewBox="0 0 24 24"><g class="sun"><circle cx="12" cy="12" r="4.5"/><path d="M12 1v3m0 16v3M1 12h3m16 0h3M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2"/></g><path class="moon" d="M20 15A9 9 0 0 1 9 3a9 9 0 1 0 11 12Z"/></svg></button>
+      </nav>
+    </header>
+    <main>
+      <section id="home">
+        <div class="intro">
+          <!-- A loose pen sketch. The falling drop and ripple share one clock. -->
+          <div class="art" role="group" aria-label="Vietnamese phin coffee">
+          <button id="lift" type="button" aria-expanded="false" aria-controls="extras">
+          <svg class="cup" viewBox="0 0 260 290" aria-hidden="true">
+            <defs>
+              <filter id="pencil" x="-8%" y="-8%" width="116%" height="116%">
+                <feTurbulence type="fractalNoise" baseFrequency=".085" numOctaves="2" seed="42" result="noise"/>
+                <feDisplacementMap in="SourceGraphic" in2="noise" scale="3.6" xChannelSelector="R" yChannelSelector="G"/>
+              </filter>
+            </defs>
+            <g filter="url(#pencil)" stroke-width="2.5">
+              <!-- A clear, slightly tapered tumbler -->
+              <path d="M54 113 Q56 148 61 192 L67 247 C69 266 184 263 191 248 Q199 177 204 112"/>
+              <path stroke-width="1.5" d="M62 128 L65 161 M68 169 l2 22 M196 130 l-5 49 M70 246 q12 13 84 10"/>
+              <g class="liquid">
+              <path class="coffee-body" fill="#ad6940" stroke="none" opacity=".78" d="M68 201 Q124 187 191 200 L186 240 C180 253 77 253 73 240Z"/>
+              <path d="M68 202 Q70 222 73 240 C80 252 180 252 186 240 L191 201" stroke-width="1.8"/>
+              <path class="surface" d="M68 201 C69 191 184 190 191 201 C190 214 69 212 68 201Z" fill="#724029" stroke-width="1.7"/>
+              </g>
+              <g class="cubes" fill="#e0eff2" stroke="#43585a" stroke-width="1.5">
+                <g class="cube-a">
+                  <path d="M78 181L99 174Q104 172 105 178L111 197Q112 201 106 202L87 208Q84 209 82 204L76 187Q74 182 78 181Z" fill-opacity=".88"/>
+                  <path d="M82 186l15 -5m-12 11 1 4" stroke="white" stroke-width="3"/>
+                </g>
+                <g class="cube-b">
+                  <path d="M151 177Q152 173 157 175L179 181Q183 182 181 188L175 204Q174 208 169 207L150 202Q144 201 146 196Z" fill-opacity=".87"/>
+                  <path d="M156 181l14 4m-15 2 -2 7" stroke="white" stroke-width="3"/>
+                </g>
+              </g>
+              <path class="pour" d="M129 90Q127 125 130 163Q131 183 120 196T139 214Q155 222 125 233" stroke="#fff1d0" stroke-width="7" pathLength="1"/>
+              <path stroke="#ffedd1" stroke-width="2" d="M80 215 l2 15 M86 217 l1 6 M174 221 l-1 8" opacity=".82"/>
+              <path d="M99 243 q33 4 77 -3 M148 237 l27 -4 M167 230 l12 -2" stroke-width="1.1"/>
+              <!-- Rim, filter plate, chamber and small side handle -->
+              <path d="M54 113 C56 97 203 97 204 113 C196 131 61 132 54 113Z" stroke-width="1.8"/>
+              <g class="filter">
+              <path d="M50 110 C30 123 226 132 210 108" stroke-width="1.6"/>
+              <path fill="var(--paper)" d="M58 97 C16 101 21 116 96 118 C188 122 256 109 214 99 Q206 96 192 96Z"/>
+              <path d="M65 42 L70 102 C79 115 184 112 191 101 L196 40" fill="var(--paper)"/>
+              <path d="M196 55 Q229 46 218 69 Q212 80 194 81 M196 61 Q219 54 211 67 Q206 74 193 75"/>
+              <path d="M75 57 l3 37 M82 59 l1 14 M176 96 l9 -8 M169 99 l15 -17 M164 98 l16 -18 M155 100 l13 -13 M150 99 l7 -7 M90 102 q17 4 46 2" stroke-width="1.4"/>
+              <!-- Lid -->
+              <path d="M65 48 Q121 61 195 47 M67 35 C44 45 78 48 120 49 C165 50 216 45 193 35 Q137 21 67 35Z" fill="var(--paper)"/>
+              <path d="M76 37 Q96 31 111 32 M173 35 l11 3 M104 43 q28 3 46 -1" stroke-width="1.3"/>
+              <path fill="var(--paper)" d="M120 34 L119 20 Q129 15 140 20 L139 34 Q130 39 120 34Z"/>
+              <path d="M120 21 q10 4 19 -1 M135 26 l-1 6" stroke-width="1.5"/>
+              </g>
+            </g>
+            <g class="dripping">
+            <path class="drop" d="M130 126 C129 132 124 135 125 139 C126 146 136 144 135 138 Q134 134 130 126Z"/>
+            <path class="ripple" stroke="#ffe5b9" stroke-width="1.6" d="M118 200 Q128 197 143 201 C140 205 112 204 118 200Z"/>
+            </g>
+          </svg>
+          <span class="hint">Lift the phin</span>
+          </button>
+          <div id="extras" role="group" aria-label="Coffee extras" hidden>
+            <button type="button" data-extra="ice" aria-pressed="false">
+              <svg viewBox="0 0 42 42" aria-hidden="true">
+                <path fill="#cce1e6" fill-opacity=".65" d="M5 14L18 5Q20 4 23 5L36 10L37 28L24 37L7 33Z"/>
+                <path d="M5 14L22 18L36 10M22 18L24 37M10 19L11 26M15 11L20 8"/>
+              </svg>Ice
+            </button>
+            <button type="button" data-extra="milk" aria-pressed="false">
+              <svg viewBox="0 0 42 42" aria-hidden="true">
+                <path d="M10 15L16 8V4L31 5V9L35 15L34 37L10 36Z" fill="#f6deae" fill-opacity=".65"/>
+                <path d="M16 8L31 9L26 15L25 36M10 15H35M14 30L15 32M18 20C17 23 12 28 18 28C24 28 19 23 18 20Z"/>
+              </svg>Milk
+            </button>
+          </div>
+          </div>
+          <h1>Hi, I’m <em>Natalie Nguyen<svg viewBox="0 0 420 24" preserveAspectRatio="none"><path d="M3 20Q178 -6 415 13"/></svg></em></h1>
+          <p>I’m a UX designer and researcher from Vietnam. Let’s make coffee.<br>On top of the glass is a phin, a traditional Vietnamese coffee filter. Lift it, add ice or milk, and take your time looking around.</p>
+        </div>
+        <!-- The preview only appears while a title is hovered or keyboard-focused. -->
+        <section id="work" aria-labelledby="selected">
+          <h2 id="selected" class="label">Selected work (02)</h2>
+          <a class="project" href="#icc">
+            Indiana Cancer Consortium
+            <figure class="preview icc-preview" aria-hidden="true">
+              <div class="icc-stage">
+                <div class="icc-laptop">
+                  <div class="icc-display">
+                    <video width="1568" height="1024" muted playsinline loop preload="none"
+                      poster="media/icc.webp" src="media/icc.mp4"></video>
+                  </div>
+                  <div class="icc-base"></div>
+                </div>
+              </div>
+              <figcaption>
+                <strong>Indiana Cancer Consortium</strong>
+                <small>UI/UX Website Design, Brand Strategy</small>
+                Making cancer resources easier to find in Indiana.
+              </figcaption>
+            </figure>
+          </a>
+          <a class="project" href="#jma">
+            JM&amp;A Group
+            <figure class="preview" aria-hidden="true">
+              <img src="images/jma.svg" alt="">
+              <figcaption>
+                <strong>JM&amp;A Field UX Optimization Tool</strong>
+                <small>UX Research</small>
+                What gets in the way of a dealership visit?
+              </figcaption>
+            </figure>
+          </a>
+        </section>
+        <section class="toolbox" aria-labelledby="tool-heading">
+          <h2 class="label" id="tool-heading">Tools I use</h2>
+          <button type="button" aria-label="Pause scrolling tools" class="motion"></button>
+          <div class="belt">
+            <ul><li>Claude</li><li>Figma</li><li>Figma Make</li><li>Framer</li></ul>
+          </div>
+        </section>
+        <script>
+          {
+            const belt = document.querySelector(".belt");
+            const motion = document.querySelector(".motion");
+            const extra = belt.firstElementChild.cloneNode(true);
+            extra.setAttribute("aria-hidden", "true");
+            belt.append(extra);
+            motion.onclick = () => {
+              const paused = belt.classList.toggle("paused");
+              motion.setAttribute("aria-label", (paused ? "Resume" : "Pause") + " scrolling tools");
+            };
+          }
+        </script>
+      </section>
+      <section id="about" hidden>
+        <h1>Call me <em>Nat.</em></h1>
+        <p>I grew up in Vietnam watching my dad, an interior designer, sketch rooms by hand. He taught me about art and architecture, but the part of his work I think about most these days is how he talked to people.</p>
+        <p>He’d ask his clients about their routines and the little things they liked to do at home. It made me curious about how two families could start with the same floor plan and need entirely different rooms.</p>
+        <p>That curiosity followed me into UX. When I’m designing a screen, I like to start a little earlier. What was someone doing just before they got here, and what are they hoping to get back to?</p>
+        <div id="photos" role="group" aria-label="About me. Select a card to bring it forward.">
+          <button type="button" aria-pressed="false"><img src="images/about/palms.webp" alt="A palm-lined street from a café table"></button>
+          <button type="button" aria-pressed="false"><img src="images/about/universal.webp" alt="Nat sitting beside a Minion"><span>minion mischief at Universal!</span></button>
+          <button type="button" aria-pressed="false"><img src="images/about/city.webp" alt="Sunlit buildings on a downtown street"></button>
+          <button type="button" aria-pressed="false"><img src="images/about/sandwich.webp" alt="Nat holding up a breakfast sandwich"></button>
+          <button type="button" aria-pressed="false"><img src="images/about/bowl.webp" alt="A rice bowl with fried calamari on the side"><span>my comfort food</span></button>
+          <button type="button" aria-pressed="false"><img src="images/about/sunshine.webp" alt="Nat in the sunshine by a pine tree"></button>
+        </div>
+        <section id="resume">
+          <h2>Focus areas</h2>
+          <ol class="grid">
+            <li>UX Research</li>
+            <li>Design Engineering</li>
+            <li>Interaction Design</li>
+            <li>Prototyping</li>
+            <li>Usability Testing</li>
+            <li>Brand and Identity</li>
+          </ol>
+          <table>
+            <caption>My Experience</caption>
+            <tbody>
+              <tr>
+                <td>Fall 2026</td>
+                <th scope="row">JM&amp;A Group<small>UX researcher · Sponsored project</small></th>
+                <td>Studied the experience of field associates. Full case study under NDA.</td>
+              </tr>
+              <tr>
+                <td>Spring 2026</td>
+                <th scope="row">Indiana Cancer Consortium<small>UX designer · Sponsored project</small></th>
+                <td>I helped redesign the navigation and prototype six key pages. In usability testing, all five tasks we compared took less time on the prototype than on the original site.</td>
+              </tr>
+              <tr>
+                <td>2026</td>
+                <th scope="row">Starbucks<small>Barista</small></th>
+                <td>Take orders, prepare drinks and coordinate with teammates during busy shifts.</td>
+              </tr>
+              <tr>
+                <td>2023–25</td>
+                <th scope="row">Shoreline Community College<small>International Student Ambassador</small></th>
+                <td>Helped international students find campus resources and settle into college life.</td>
+              </tr>
+            </tbody>
+          </table>
+          <table>
+            <caption>Where I’ve studied</caption>
+            <tbody>
+              <tr>
+                <td>2025–present</td>
+                <th scope="row">Purdue University<small>West Lafayette, Indiana</small></th>
+                <td>BS in UX Design</td>
+              </tr>
+              <tr>
+                <td>Until 2025</td>
+                <th scope="row">Shoreline College<small>Shoreline, Washington</small></th>
+                <td>Direct Transfer Associate of Arts</td>
+              </tr>
+            </tbody>
+          </table>
+        </section></section>
+
+    </main>
+    <footer>
+      <p class="signoff">Thanks for scrolling!</p>
+      <h2>Let’s work together</h2>
+      <div id="links"><span>West Lafayette, IN</span>
+        <a href="mailto:natalienguyenn18@gmail.com">natalienguyenn18@gmail.com</a>
+        <a href="https://www.linkedin.com/in/natalie-nguyen-b96b062ab/">LinkedIn</a></div>
+      <div class="bottom"><span>My local time &nbsp;<time></time></span>
+        <button id="top">Back to top ↑</button><span>© 2026 Natalie Nguyen</span></div>
+    </footer>
+<!-- Edit the ICC case study here. Each image can be replaced independently. -->
+<dialog id="iccCase" aria-labelledby="caseTitle">
+<div class="switch"><a href="#icc">Indiana Cancer Consortium</a><a href="#jma">JM&amp;A Group</a></div>
+<div class="sheet">
+<div class="tools"><button id="expand" aria-label="Expand case study" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m6 0h5v-5M4 4l6 6m4 4 6 6M4 20l6-6m4-4 6-6"/></svg></button><a href="#work" aria-label="Close case study">×</a></div>
+<div class="reader" tabindex="0" role="region" aria-label="Case study">
+<article hidden tabindex="-1"></article>
+<div class="story">
+<!-- Overview -->
+<section aria-labelledby="caseTitle">
+<div class="project-logo icc-logo"><img src="images/icc-logo.webp" alt="Indiana Cancer Consortium"></div>
+<h1 id="caseTitle">Making cancer resources easier to find in Indiana.</h1>
+<div class="jump">
+<span><a href="#icc/overview">Overview</a></span>
+<span><a href="#icc/problem">Problem</a></span>
+<span><a href="#icc/research">Research</a></span>
+<span><a href="#icc/testing">Testing</a></span>
+<span><a href="#icc/solution">Solution</a></span>
+</div>
+<dl>
+<div><dt>My role</dt><dd>UX designer<br>Lo-fi and mid-fi prototyping, UX copywriting and usability testing</dd></div>
+<div><dt>Timeline</dt><dd>12 weeks</dd></div>
+<div><dt>Team</dt><dd>Purdue Experience Studio · Team of 8</dd></div>
+<div><dt>Deliverables</dt><dd>Interactive prototype, site map, design system and social media kit</dd></div>
+</dl>
+<figure class="cover" aria-label="Indiana Cancer Consortium website walkthrough">
+  <div class="icc-display">
+    <video id="icc-film" width="1568" height="1024" controls muted playsinline loop preload="none"
+      poster="media/icc.webp" src="media/icc.mp4" aria-label="Explore the Indiana Cancer Consortium website">
+      <a href="media/icc.mp4">Watch the website walkthrough</a>
+    </video>
+  </div>
+  <div class="icc-base" aria-hidden="true"></div>
+</figure>
+<div class="split" id="icc-overview">
+<div><span class="label">Overview</span><h2>One member had stopped using the website altogether.</h2></div>
+<div>
+<p>They relied on email to stay connected. That detail from our interviews stuck with me. If someone who already knew the Indiana Cancer Consortium (ICC) had given up on the site, where would a first-time visitor start?</p>
+<p>Through Purdue’s Experience Studio, our team redesigned the paths people use to join ICC, find cancer resources and attend events. I worked on low- and mid-fidelity prototypes, wrote interface copy and helped test whether people could find what they came for.</p>
+<p><strong>All five tasks we compared took less time in the prototype.</strong> Finding questions to ask a doctor before a screening went from over two minutes on the original site to under ten seconds in testing.</p>
+</div></div>
+</section>
+
+<section class="split" id="icc-problem">
+<div><span class="label">Problem</span><h2>Three “Join Now” buttons led to the same dead end.</h2></div>
+<div><p>On ICC’s decade-old site, someone could pick a committee, click “Join Now” and land on a general contact page. Nothing there explained how to join the committee they’d just chosen.</p>
+<p>ICC wanted to grow membership while making the site more useful to existing members. That meant showing visitors what they could join and giving returning members a direct route to the Indiana Cancer Control Plan and Annual Meeting.</p></div>
+</section>
+
+<section id="icc-research">
+<span class="label">Research</span><h2>Where did people expect to go first?</h2>
+<div class="duo">
+<div><h3>Reviewing the existing site</h3><p>Four teammates independently reviewed the site against Nielsen’s ten usability heuristics. We logged the location, severity and a suggested fix for each issue. Some links went nowhere. Others worked but sent visitors somewhere surprising, like a newsletter sign-up under “Districts.”</p></div>
+<div><h3>Comparing ten state coalitions</h3><p>We compared how other states presented membership, events and resources. The most useful examples paired a clear invitation to join with evidence of what membership offered. We carried that idea into the wireframes, along with categorized resources and a search bar.</p></div>
+</div>
+<div class="cells four">
+<div>Heuristic evaluation<div class="icc-slot" data-photo="review" aria-hidden="true"><svg class="research-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M21 37H9a4 4 0 0 1-4-4V11a4 4 0 0 1 4-4h28a4 4 0 0 1 4 4v10M5 16h36M11 11.5h.2m5 0h.2M12 23h8m-8 6h5"/><circle cx="31" cy="30" r="8"/><path d="m37 36 6 6"/></svg></div></div>
+<div>Competitive analysis<div class="icc-slot" data-photo="states"><img src="images/icc-states.webp" alt="Comparison of ten state cancer coalition websites grouped by strengths and weaknesses" loading="lazy"></div></div>
+<div>Current site testing<div class="icc-slot" data-photo="baseline"><img src="images/icc-tasks.webp" alt="Task walkthrough grid showing completion times and difficulties on the original site" loading="lazy"></div></div>
+<div>Member interviews<div class="icc-slot" data-photo="notes" aria-hidden="true"><svg class="research-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M15 31 6 38v-9a6 6 0 0 1-2-4V12a6 6 0 0 1 6-6h18a6 6 0 0 1 6 6v4M15 31h2M11 14h15M11 21h5"/><path d="M26 21h13a5 5 0 0 1 5 5v7a5 5 0 0 1-4 5v5l-7-5h-7a5 5 0 0 1-5-5v-7a5 5 0 0 1 5-5ZM28 29.5h.1m4.4 0h.1m4.4 0h.1"/></svg></div></div>
+</div>
+<div class="duo">
+<div><h3>Testing the original site with nine people</h3><p>In a cognitive walkthrough, we gave people seven tasks, from signing up for the newsletter to finding a survivor’s story. We watched where they clicked first and whether they could tell they’d succeeded. We timed five participants to establish a baseline.</p></div>
+<div><h3>Listening to three ICC members</h3><p>We interviewed individual and organizational members over video and grouped our notes in Figma. Members described outdated information and crowded pages. Members kept coming back to the five-year cancer plan and the annual conference.</p></div>
+</div>
+</section>
+
+<section id="icc-development">
+<span class="label">Information architecture</span><h2>People looked for survivor stories under Membership. We followed their lead.</h2>
+<div class="split media map-row">
+<div class="icc-slot" data-photo="map">
+<video id="icc-map" controls muted playsinline loop preload="none"
+  poster="media/icc-map.webp" src="media/icc-map.mp4" aria-label="Revised site map for the Indiana Cancer Consortium">
+  <a href="media/icc-map.mp4">Watch the revised site map walkthrough</a>
+</video>
+</div>
+<div><h3>Deciding what belonged together</h3><p>Most people in our walkthroughs went to Membership first to find a survivor’s story. We moved Hoosier Survivor Stories there. That first click gave us a practical way to review the rest of the site.</p>
+<p>We reviewed every existing and planned page and decided what to keep, combine or remove. We mapped the menus, dropdowns and footer in FigJam, made a clickable version and revised it with our sponsors.</p></div>
+</div>
+</section>
+
+<section id="icc-sketches">
+<span class="label">Sketching and co-design</span><h2>What deserves space on the homepage?</h2>
+<div class="split media">
+<div class="pair"><figure><a class="icc-slot study-image" data-photo="sketch1" href="images/icc-sketch1.webp" target="_blank" rel="noopener" aria-label="Open first sketch at full size in a new tab"><img src="images/icc-sketch1.webp" alt="First homepage sketch in pencil with a search bar, cancer plan link, statistics and event cards" loading="eager"></a></figure><figure><a class="icc-slot study-image" data-photo="sketch2" href="images/icc-sketch2.webp" target="_blank" rel="noopener" aria-label="Open second sketch at full size in a new tab"><img src="images/icc-sketch2.webp" alt="Second homepage sketch in ink with an annual event, membership invitation and survivor story" loading="eager"></a></figure></div>
+<div><h3>Sketching in pairs</h3><p>We chose Home, Membership, Events and Resources based on sponsor priorities and the tasks people struggled with. Each pair sketched two or three versions. In the second homepage sketch, we tried to show more of ICC’s work without making the page harder to scan.</p></div>
+</div>
+<div class="duo">
+<div><h3>Sketching with our sponsors</h3><p>In a co-design workshop, we sketched layouts together and talked through what members needed first. Our sponsors wanted a visible member area, clearer benefits and a dedicated page for the Annual Meeting as ICC added more events.</p></div>
+<div><h3>Choosing a desktop scope</h3><p>Our development sponsor planned to build the site in WordPress with Divi. We agreed to focus the prototype on desktop and leave mobile adaptation for implementation.</p></div>
+</div>
+</section>
+
+<section id="icc-design">
+<span class="label">My design work</span><h2>What should someone know before they click “Join”?</h2>
+<div class="split media">
+<a class="icc-slot study-image" data-photo="wireframes" href="images/icc-wireframes.webp" target="_blank" rel="noopener" aria-label="Open low-fidelity wireframes at full size in a new tab"><img src="images/icc-wireframes.webp" alt="Low-fidelity homepage wireframe showing the ICC plan, membership, newsletter, events and sponsors" loading="eager"></a>
+<div><h3>Pairing words with actions</h3><p>As I worked on the wireframes and UX copy, I kept coming back to those “Join Now” buttons. On Membership, I wanted people to understand the benefits before asking them to apply. On Events, it meant keeping the date and registration action together.</p>
+<p>We added search to the navigation and grouped resources into categories so visitors could scan a few choices before opening a longer list.</p></div>
+</div>
+<div class="split media">
+<a class="icc-slot study-image" data-photo="system" href="images/icc-system.webp" target="_blank" rel="noopener" aria-label="Open design system at full size in a new tab"><img src="images/icc-system.webp" alt="ICC design system showing the brand palette, typography, gradients and reusable components" loading="eager"></a>
+<div><h3>Giving familiar elements a consistent role</h3><p>We kept ICC’s purple, blue and green, paired Raleway headings with Helvetica Neue body text and defined spacing across pages. A card first designed for past events also worked for workgroups. Reusable banners and FAQ sections gave us a starting point for each new page.</p></div>
+</div>
+<div class="duo">
+<div><h3>Exploring layouts in Figma Make</h3><p>We used our wireframes to explore alternatives for Home, Membership and Resources. We gave Figma Make constraints around ICC’s identity, membership goals and what the team could build in Divi.</p></div>
+<div><h3>Rebuilding the prototype by hand</h3><p>We checked the options against our site review and examples from other coalitions. I helped rebuild the mid-fidelity screens in Figma so we could choose which content came first and test the paths ourselves. The team also explored Partnerships, Events and Get Screened.</p></div>
+</div>
+</section>
+
+<section id="icc-testing">
+<div class="split"><div><span class="label">Testing</span><h2>Finding screening questions went from minutes to seconds.</h2></div>
+<div><p>We asked nine members and nonmembers to think aloud as they worked through the mid-fidelity prototype. We met members online and nonmembers in person. I helped test the flows, and we used session recordings to compare task times with the original site.</p>
+<p>We compared five tasks across rounds. Three of the clearest changes involved screening, membership and the Annual Meeting.</p></div></div>
+<div class="cells results" id="icc-results">
+<div><strong>~138s → 7s</strong>Find questions to ask a doctor about screening</div>
+<div><strong>~40s → 5s</strong>Sign up for membership</div>
+<div><strong>~25s → 7s</strong>Register for the Annual Meeting</div>
+</div>
+<p class="timing">Approximate times from our study chart. We timed five people on the original site and nine on the prototype. These were separate test groups. We didn’t measure live site performance.</p>
+<div class="duo">
+<div><h3>Faster, but still hard to find</h3><p>Finding the Indiana Cancer Control Plan took about 20 seconds, down from 40. It was still the slowest of the five tasks, and participants told us the plan was hard to locate. That mattered because members had named it as a reason to visit.</p></div>
+<div><h3>One change we made after testing</h3><p>Time to sign up for the newsletter fell from about 41 seconds to 16, yet several people still had trouble finding it. Our prototype expected everyone to start on the homepage. We added sign-up to more pages so visitors could subscribe where they were already reading.</p></div>
+</div>
+</section>
+
+<section id="icc-solution">
+<span class="label">Solution</span><h2>A desktop prototype ICC could walk through, page by page.</h2>
+<div class="split media"><div class="icc-slot" data-photo="home">
+<video controls muted playsinline loop preload="none" poster="media/icc-home.webp" src="media/icc-home.mp4" aria-label="Homepage and navigation walkthrough"></video>
+</div><div><span class="label">01</span><h3>Home, navigation and footer</h3><p>We gave the Cancer Control Plan and events more prominent places in the navigation. Dropdowns reveal what’s inside each section, and a highlighted tab shows where you are. The homepage introduces ICC through its initiatives, upcoming events and sponsors.</p></div></div>
+<div class="split media"><div class="icc-slot" data-photo="membership">
+<video controls muted playsinline loop preload="none" poster="media/icc-membership.webp" src="media/icc-membership.mp4" aria-label="Membership page walkthrough"></video>
+</div><div><span class="label">02</span><h3>Membership</h3><p>We brought benefits and member stories together so someone considering membership could see what participation looks like before applying. Returning members also have a clearer route to their own area.</p></div></div>
+<div class="split media"><a class="icc-slot study-image" data-photo="involvement" href="images/icc-partnership.webp" target="_blank" rel="noopener" aria-label="Open Partnership page at full size in a new tab"><img src="images/icc-partnership.webp" alt="ICC Partnership page with a Join Us button and benefits for organizations"></a><div><span class="label">03</span><h3>Get Involved and Partnership</h3><p>We gave organizations exploring a partnership their own page. That gave us space to explain collaboration separately from the steps an individual would take to get involved.</p></div></div>
+<div class="split media"><div class="icc-slot" data-photo="events">
+<video controls muted playsinline loop preload="none" poster="media/icc-events.webp" src="media/icc-events.mp4" aria-label="Events and Resources walkthrough"></video>
+</div><div><span class="label">04</span><h3>Events and Resources</h3><p>We kept these two pages at mid-fidelity. The WordPress calendar plugin would determine how events appeared, and ICC was still deciding which resources to include. Our layouts showed how to prioritize the Annual Meeting and group resources while leaving those decisions open.</p></div></div>
+</section>
+
+<section>
+<div class="split"><div><span class="label">Handoff</span><h2>What we handed off to ICC.</h2></div>
+<div><p>Our team delivered a clickable Figma prototype with high-fidelity designs for the core pages, a revised site map, a design system and a Canva kit. We recommended three next steps for the WordPress build.</p></div></div>
+<div class="cells steps">
+<div><span class="label">Next step 01</span>Develop members-only pages and explore a contact directory for networking.</div>
+<div><span class="label">Next step 02</span>Choose a calendar plugin and adapt the event layouts to its registration flow.</div>
+<div><span class="label">Next step 03</span>Apply the design system to secondary pages, starting with About Us.</div>
+</div></section>
+<div class="thanks"><span class="sign"></span><div><h4>Thanks for visiting!</h4><p>Curious about the project? Email me at <a href="mailto:natalienguyenn18@gmail.com">natalienguyenn18@gmail.com</a>.</p></div></div>
+<section><h2 class="label">Next project</h2><div class="cells moreWork">
+<a href="#jma"><span class="label">Fall 2026</span><h2>JM&amp;A Group</h2>UX research on the field associate experience · NDA</a>
+
+</div></section>
+</div></div></div></dialog>
+</body></html>

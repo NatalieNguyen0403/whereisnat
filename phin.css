@@ -1,0 +1,33 @@
+/* Give the introduction most of the opening screen. */
+@media(min-width:621px){
+  #home .intro{margin-top:0;min-height:clamp(420px,calc(88svh - 88px),1050px);padding-bottom:4svh}
+  #home .intro p{margin-top:34px;line-height:1.75}
+  #home .intro .art{top:calc(50% - 2svh);height:clamp(248px,min(32vw,49svh),390px)}
+  #home #work{margin-top:clamp(42px,6svh,96px)}
+}
+@media(max-width:620px){
+  #home .intro{min-height:calc(91svh - 74px);justify-content:center;padding-block:55px 36px}
+  #home .intro .art{margin-top:42px;width:min(72%,256px)}
+  #home #work{margin-top:72px}
+}
+#lift.model{touch-action:pan-y;cursor:grab;user-select:none;-webkit-user-select:none;-webkit-tap-highlight-color:transparent}
+#lift.model:active{cursor:grabbing}
+.model .cup{display:none}
+.model canvas{display:block;position:absolute;inset:5%;width:90%;height:90%;pointer-events:none}
+.model .hint{font-size:clamp(11px,1.1vw,14px);bottom:calc(5% - 9px);line-height:1.35}
+@media(max-width:780px){.model .hint{bottom:calc(5% - 20px)}}
+
+/* The canvas stays inside the real coffee control throughout the entrance. */
+.phin-pending body {visibility:hidden}
+#home {animation:none}
+.brewing .intro {z-index:6;pointer-events:none}
+.brewing .art {z-index:1}
+.brewing :is(header,footer,#work,.toolbox,.intro h1,.intro p,.hint) {
+  animation:reveal-home 3s both;
+  pointer-events:none;
+}
+.brewing .intro h1 svg {animation:draw .9s 2s backwards}
+@keyframes reveal-home {
+  0%,63% {opacity:0}
+  96%,100% {opacity:1}
+}

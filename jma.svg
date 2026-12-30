@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 330">
+<rect width="560" height="330" fill="#dce5ee"/>
+<g transform="rotate(-7 280 165)">
+<path fill="#fdfbf5" d="M99 54h358v247H99z"/>
+<path fill="#243954" d="M96 47h362v246H96z"/>
+<g fill="white" font-family="Arial"><text x="126" y="108" font-size="29">JM&amp;A Group</text><text x="127" y="133" font-size="12" letter-spacing="2">FIELD RESEARCH</text></g>
+<g fill="none" stroke="#afbdd1">
+<path d="M96 258 Q140 183 232 222 T395 207 T458 165"/>
+<path d="M96 268 Q140 193 232 232 T395 217 T458 175"/>
+<path d="M96 278 Q140 203 232 242 T395 227 T458 185"/>
+</g></g></svg>

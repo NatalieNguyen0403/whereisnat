@@ -1,0 +1,122 @@
+@font-face{font-family:Poppins;src:url('fonts/poppins-400.woff2') format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:Poppins;src:url('fonts/poppins-500.woff2') format('woff2');font-weight:500;font-display:swap}
+@font-face{font-family:Poppins;src:url('fonts/poppins-600.woff2') format('woff2');font-weight:600;font-display:swap}
+@font-face{font-family:Poppins;src:url('fonts/poppins-900.woff2') format('woff2');font-weight:900;font-display:swap}
+
+body, .label, dt, .grid li::before, em, .hint, .questions>div:before {
+  font-family:Poppins, "Helvetica Neue", Arial, sans-serif;
+}
+body {letter-spacing:-.025em}
+.label,dt,.grid li::before {font-weight:600;letter-spacing:.11em}
+h1,footer h2,.project,.belt {font-weight:900;letter-spacing:-.055em;text-transform:uppercase}
+em,.hint {font-style:normal}
+h2:not(.label),h3:not(.label),caption {font-weight:600}
+#resume > h2, #resume caption {font-weight:400;font-size:24px}
+footer h2:not(.label) {font-weight:900}
+.reader .project-logo+h1 {line-height:1.06;max-width:26ch;text-wrap:balance}
+.reader {overflow-wrap:anywhere}
+.intro {padding-top:clamp(44px,6vh,70px)}
+.intro h1 {font-size:clamp(25px,3.94vw,51px)}
+.intro p {font-size:clamp(15px,1.32vw,17px);letter-spacing:-.03em}
+#work {margin-top:clamp(75px,8vw,104px);padding:0;min-height:0;scroll-margin-top:115px}
+#selected {font-size:13px;margin-bottom:20px;color:var(--ink)}
+.project {font-size:clamp(21px,2.55vw,33px);padding:11px 0;line-height:1.18}
+.project span {font-family:Arial,sans-serif;font-weight:400;letter-spacing:0}
+.preview {width:min(45%,475px);top:62%;text-transform:none;z-index:2}
+.preview figcaption {line-height:1.4}
+.toolbox {position:relative;left:50%;transform:translateX(-50%);width:100vw;max-width:100vw;overflow:hidden;margin-top:clamp(110px,11vw,148px);text-align:center;padding:6px 0}
+#tool-heading {color:var(--ink);font-size:13px;display:inline-block;vertical-align:middle}
+.motion {display:inline-grid;place-items:center;vertical-align:middle;width:32px;height:32px;color:var(--muted);border-radius:50%}
+.motion:before {content:"";width:4px;height:11px;border-inline:3px solid}
+.motion[aria-label^=Resume]:before {width:0;height:0;border:6px solid transparent;border-left:10px solid;margin-left:6px}
+.belt {display:flex;width:max-content;margin-top:16px;font-size:max(30px,2.85vw);line-height:1.25;animation:roll 28s linear infinite}
+.belt ul {display:flex;align-items:center;justify-content:space-around;min-width:100vw;padding:0;margin:0;list-style:none}
+.belt li {display:flex;align-items:center;white-space:nowrap;margin:0}
+.belt li:after {content:"";width:.59em;height:.59em;margin-inline:1.3em;background:var(--nat-accent);clip-path:polygon(38% 0,62% 0,66% 17%,82% 9%,96% 28%,84% 43%,100% 51%,94% 74%,74% 73%,72% 95%,50% 100%,41% 83%,23% 93%,7% 76%,16% 59%,0 48%,6% 26%,25% 27%)}
+.belt.paused {animation-play-state:paused}
+@keyframes roll {to {transform:translateX(-50%)}}
+html {overflow-x:clip}
+@media(hover:none),(max-width:620px){
+  .toolbox {margin-top:52px}
+  .project {font-size:clamp(18px,4.85vw,29px)}
+}
+@media(max-width:620px){
+  .intro {padding-top:40px}
+  .intro h1 {font-size:6.55vw}
+  #work {margin-top:64px}
+  .preview {width:100%;top:100%}
+  .toolbox:has(.belt) {margin-top:84px}
+  .switch a {font-size:11px}
+  .reader .project-logo+h1 {font-size:clamp(23px,7.1vw,30px)}
+}
+@media(prefers-reduced-motion:reduce){
+  .motion,.belt ul[aria-hidden] {display:none}
+  .belt {animation:none;width:100%;font-size:24px}
+  .belt ul {flex-wrap:wrap;justify-content:center;gap:12px 22px;padding:0 14px}
+  .belt li:after {display:none}
+}
+
+h1, footer h2, .project, .belt {letter-spacing:-.038em;word-spacing:.075em}
+
+/* Give the phin and project covers independent rows. */
+@media(min-width:621px){
+  .intro {display:flex;flex-direction:column;justify-content:center;
+    padding:0;min-height:clamp(245px,25vw,324px);margin-top:clamp(16px,3vh,40px)}
+  .intro .art {top:50%}
+  #work {margin-top:clamp(48px,5vw,76px)}
+  .toolbox {margin-top:88px}
+
+}
+@media(min-width:621px) and (hover:hover){
+  #work {display:flex;flex-direction:column;justify-content:center;min-height:min(calc(24.6vw + 48px),366px)}
+  .preview {top:50%}
+}
+@media(max-width:620px) and (hover:hover){
+  .preview {top:calc(100% + 20px);width:min(100%,320px);left:50%;translate:-50% 0}
+  #home:has(.project:hover,.project:focus-visible) .toolbox {margin-top:310px}
+}
+
+/* Handwritten closing note above the contact links. */
+@font-face {
+  font-family:Caveat;
+  src:url("fonts/caveat-500.woff2") format("woff2");
+  font-weight:500;
+  font-display:swap;
+}
+footer {margin-top:clamp(100px,12vw,160px);text-align:center}
+footer .signoff {
+  width:fit-content;
+  margin:0 auto 9px;
+  color:var(--ink);
+  font:500 15px/1.1 Caveat,cursive;
+  letter-spacing:-.015em;
+  transform:rotate(-4deg);
+}
+footer h2:not(.label) {
+  text-transform:none;
+  font-size:17px;
+  font-weight:600;
+  line-height:1.13;
+  letter-spacing:-.048em;
+  word-spacing:normal;
+}
+footer #links {justify-content:center;margin:16px auto 48px}
+@media(max-width:540px){
+  footer #links {flex-direction:column;margin-top:16px}
+  footer .bottom {justify-content:center;gap:14px 24px}
+}
+
+/* Shared case-study laptop, scaled to the project preview. */
+.icc-stage {
+  display:grid; grid-template-columns:minmax(0,1fr); place-items:center; aspect-ratio:16/9;
+  background:#fff; border-radius:10px;
+}
+.icc-laptop {width:80%}
+.preview figcaption {
+  display:grid; gap:4px; padding:6px 6px 5px; text-align:left;
+  font-size:clamp(12px,1vw,13px); font-weight:400; letter-spacing:-.02em;
+}
+.preview strong {color:var(--ink); font-size:1.25em; font-weight:500}
+.preview small {margin:0; font-size:1em; color:var(--muted)}
+
+.journey .research-icon {width:32%;max-width:56px;color:var(--nat-accent)}
